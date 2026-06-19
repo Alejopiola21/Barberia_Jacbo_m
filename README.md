@@ -6,6 +6,12 @@ Su diseño visual y experiencia de usuario están optimizados para el uso ágil 
 
 ---
 
+## 📲 Descargar Instalador (APK)
+Puedes descargar e instalar la aplicación directamente desde tu celular haciendo clic aquí:
+👉 **[DESCARGAR Barbería Jacob Manager APK](https://github.com/Alejopiola21/Barberia_Jacbo_m/raw/main/Barberia_Jacob_Manager.apk)** (19.4 MB)
+
+---
+
 ## 🎨 Identidad Visual y Estética Premium
 La interfaz está inspirada en las barberías clásicas de estilo premium y elegante, incorporando:
 - **Colores Principales**: Fondo Negro Puro (`#121212`), detalles vibrantes en Rojo Barber (`#D32F2F`), grises oscuros y textos blancos.
